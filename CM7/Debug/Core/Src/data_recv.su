@@ -1,0 +1,2 @@
+../Core/Src/data_recv.c:7:6:udp_receive_callback	24	static
+../Core/Src/data_recv.c:22:6:UDP_start_receive	8	static

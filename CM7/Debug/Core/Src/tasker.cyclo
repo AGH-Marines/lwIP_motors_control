@@ -1,0 +1,3 @@
+../Core/Src/tasker.c:36:6:initTask	1
+../Core/Src/tasker.c:53:6:DispatcherTask	2
+../Core/Src/tasker.c:72:6:System_init	1

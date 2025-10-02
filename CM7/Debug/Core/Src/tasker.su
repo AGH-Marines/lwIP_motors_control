@@ -1,0 +1,3 @@
+../Core/Src/tasker.c:36:6:initTask	16	static
+../Core/Src/tasker.c:53:6:DispatcherTask	24	static
+../Core/Src/tasker.c:72:6:System_init	24	static
